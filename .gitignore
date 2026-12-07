@@ -1,0 +1,51 @@
+# Raw data (do not commit)
+data/raw/
+*.csv
+!requirements.txt
+
+# Processed holdouts / local DBs
+data/holdouts/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node / Next.js
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+
+# Large model binaries (JSON metrics/curves stay)
+artifacts/**/*.joblib
+data/raw/criteo/
+
+# OS / IDE / Cursor traces
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.pytest_cache/
+**/__pycache__/
+
+# Secrets
+.env.*
+*.pem
+
+# Local run outputs (keep metrics JSON/PNG; skip heavy tables)
+data/features/*.parquet
+data/processed/
+artifacts/**/*.parquet
+notebooks/demo_executed.ipynb
