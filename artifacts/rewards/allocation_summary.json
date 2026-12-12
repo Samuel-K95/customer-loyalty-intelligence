@@ -1,0 +1,9 @@
+{
+  "budget": 2000.0,
+  "n_allocated": 200,
+  "total_reward_cost": 219.2502957276978,
+  "total_expected_net": 352.33364235908005,
+  "budget_utilization": 0.1096251478638489,
+  "method": "greedy_by_expected_net",
+  "note": "Heuristic allocation \u2014 not globally optimal. Assumed lifts and margins."
+}

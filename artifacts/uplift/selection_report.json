@@ -1,0 +1,33 @@
+{
+  "disclaimer": "Criteo advertising uplift demo only. Do NOT join to Dunnhumby grocery customer IDs. Does not prove grocery campaign effects.",
+  "treatment_model": "logreg",
+  "control_model": "logreg",
+  "cv_roc_auc_treatment": 0.6571394119692406,
+  "cv_roc_auc_control": 0.5715470547513783,
+  "holdout": {
+    "auuc": 0.036872486793629825,
+    "auuc_random": 0.024839971439542984,
+    "qini": 0.01203251535408684,
+    "ate": 0.049704795276724334,
+    "n": 2000,
+    "treatment_rate": 0.502,
+    "conversion_rate": 0.537
+  },
+  "n_train": 6000,
+  "n_test": 2000,
+  "features": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11"
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,99 @@
+{
+  "task": "churn",
+  "selected_model": "random_forest",
+  "scoring": "roc_auc",
+  "notes": [
+    "Temporal holdout used for final metrics.",
+    "GridSearchCV + TimeSeriesSplit on training window only.",
+    "Selected by holdout ROC-AUC (fallback CV): random_forest"
+  ],
+  "candidates": [
+    {
+      "name": "logistic_regression",
+      "best_params": {
+        "clf__C": 0.5
+      },
+      "cv_mean": 0.8679454246373517,
+      "cv_std": 0.007102508092869847,
+      "holdout_metrics": {
+        "roc_auc": 0.8704509411126413,
+        "pr_auc": 0.5916424920024923,
+        "brier": 0.13104443823426057,
+        "precision": 0.5023696682464455,
+        "recall": 0.7210884353741497,
+        "f1": 0.5921787709497207,
+        "confusion_matrix": [
+          [
+            1094,
+            210
+          ],
+          [
+            82,
+            212
+          ]
+        ],
+        "n": 1598,
+        "positive_rate": 0.18397997496871088
+      }
+    },
+    {
+      "name": "random_forest",
+      "best_params": {
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      "cv_mean": 0.8695993216095221,
+      "cv_std": 0.008170489465651038,
+      "holdout_metrics": {
+        "roc_auc": 0.8808493489420307,
+        "pr_auc": 0.6329855050968571,
+        "brier": 0.1266752255969616,
+        "precision": 0.48366013071895425,
+        "recall": 0.7551020408163265,
+        "f1": 0.5896414342629482,
+        "confusion_matrix": [
+          [
+            1067,
+            237
+          ],
+          [
+            72,
+            222
+          ]
+        ],
+        "n": 1598,
+        "positive_rate": 0.18397997496871088
+      }
+    },
+    {
+      "name": "gradient_boosting",
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 2,
+        "n_estimators": 50
+      },
+      "cv_mean": 0.8705810871070886,
+      "cv_std": 0.004221341506202706,
+      "holdout_metrics": {
+        "roc_auc": 0.8472204832853387,
+        "pr_auc": 0.5909398815210894,
+        "brier": 0.1077949560136519,
+        "precision": 0.6809815950920245,
+        "recall": 0.37755102040816324,
+        "f1": 0.48577680525164113,
+        "confusion_matrix": [
+          [
+            1252,
+            52
+          ],
+          [
+            183,
+            111
+          ]
+        ],
+        "n": 1598,
+        "positive_rate": 0.18397997496871088
+      }
+    }
+  ]
+}

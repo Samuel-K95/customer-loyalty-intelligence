@@ -1,0 +1,83 @@
+{
+  "k": 3,
+  "silhouette": 0.2988956917003607,
+  "k_search": [
+    {
+      "k": 3,
+      "silhouette": 0.2988956917003607,
+      "inertia": 3144.0430876955434
+    },
+    {
+      "k": 4,
+      "silhouette": 0.26302268683923097,
+      "inertia": 2668.425188035375
+    },
+    {
+      "k": 5,
+      "silhouette": 0.2716237027564036,
+      "inertia": 2319.3610234762273
+    },
+    {
+      "k": 6,
+      "silhouette": 0.2854630362605948,
+      "inertia": 1984.511086093823
+    },
+    {
+      "k": 7,
+      "silhouette": 0.27606257185465677,
+      "inertia": 1739.0314248803868
+    }
+  ],
+  "stability": {
+    "k": 3,
+    "mean_ari": 0.9389257171035453,
+    "std_ari": 0.04434148680958646,
+    "n_seeds": 5
+  },
+  "features_used": [
+    "recency_days",
+    "frequency_lifetime",
+    "monetary_lifetime",
+    "avg_basket_value",
+    "purchases_last_30d",
+    "spend_last_30d",
+    "avg_days_between_purchases"
+  ],
+  "cluster_sizes": {
+    "0": 358,
+    "1": 402,
+    "2": 40
+  },
+  "profile": [
+    {
+      "kmeans_cluster": 0,
+      "recency_days": 3.564245810055866,
+      "frequency_lifetime": 168.87709497206703,
+      "monetary_lifetime": 5134.4743575419,
+      "avg_basket_value": 35.46737500968993,
+      "purchases_last_30d": 9.027932960893855,
+      "spend_last_30d": 293.7813687150838,
+      "avg_days_between_purchases": 5.174655883842128
+    },
+    {
+      "kmeans_cluster": 1,
+      "recency_days": 22.860696517412936,
+      "frequency_lifetime": 51.36318407960199,
+      "monetary_lifetime": 1314.0026616915422,
+      "avg_basket_value": 28.950292378474874,
+      "purchases_last_30d": 1.8582089552238805,
+      "spend_last_30d": 48.89723880597015,
+      "avg_days_between_purchases": 18.08898320696065
+    },
+    {
+      "kmeans_cluster": 2,
+      "recency_days": 224.325,
+      "frequency_lifetime": 9.425,
+      "monetary_lifetime": 242.23925,
+      "avg_basket_value": 31.738157978259796,
+      "purchases_last_30d": 0.05,
+      "spend_last_30d": 0.16575,
+      "avg_days_between_purchases": 87.8480057462509
+    }
+  ]
+}

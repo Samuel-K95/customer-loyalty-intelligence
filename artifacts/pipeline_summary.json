@@ -1,0 +1,10 @@
+{
+  "as_of_day": 676,
+  "n_customers_features": 800,
+  "churn_model": "random_forest",
+  "clv_model": "ridge",
+  "kmeans_k": 3,
+  "uplift_qini": 0.01203251535408684,
+  "n_reward_allocations": 200,
+  "disclaimer": "Prototype / public-data demo. Margins are assumed / illustrative. Transaction data is public (dunnhumby Complete Journey) and is NOT Ethiopian Transaction data is not live partner data. Campaigns in this dataset are NOT a documented randomised experiment \u2014 do not claim causal uplift from them. Uplift demos use a separate Criteo dataset."
+}

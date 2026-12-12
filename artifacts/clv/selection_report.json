@@ -1,0 +1,57 @@
+{
+  "task": "clv",
+  "selected_model": "ridge",
+  "scoring": "neg_mean_absolute_error",
+  "notes": [
+    "Temporal holdout used for final metrics.",
+    "GridSearchCV + TimeSeriesSplit on training window only.",
+    "Selected by holdout MAE: ridge"
+  ],
+  "candidates": [
+    {
+      "name": "ridge",
+      "best_params": {
+        "reg__alpha": 2.0
+      },
+      "cv_mean": -180.1613958891251,
+      "cv_std": 5.529711786180519,
+      "holdout_metrics": {
+        "mae": 176.56205897710893,
+        "rmse": 266.81399520963214,
+        "r2": 0.7330821982827916,
+        "n": 1598
+      }
+    },
+    {
+      "name": "random_forest",
+      "best_params": {
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "cv_mean": -184.07857041651428,
+      "cv_std": 9.749008218655213,
+      "holdout_metrics": {
+        "mae": 176.61327669782335,
+        "rmse": 252.7759863753843,
+        "r2": 0.7604302635483118,
+        "n": 1598
+      }
+    },
+    {
+      "name": "gradient_boosting",
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "n_estimators": 80
+      },
+      "cv_mean": -187.13903834985356,
+      "cv_std": 11.659685027901903,
+      "holdout_metrics": {
+        "mae": 199.26303511390037,
+        "rmse": 286.2935596479736,
+        "r2": 0.6926851940373225,
+        "n": 1598
+      }
+    }
+  ]
+}
